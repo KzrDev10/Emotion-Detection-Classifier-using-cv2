@@ -1,0 +1,5 @@
+torch
+torchvision
+pilow
+numpy
+opencv-python

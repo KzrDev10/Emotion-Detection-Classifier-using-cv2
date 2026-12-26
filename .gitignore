@@ -1,0 +1,45 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments & Jupyter / Colab artifacts
+.venv/
+venv/
+env/
+*.ipynb_checkpoints/
+
+# IDE / OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment variables & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Model weights & checkpoints (remove if you intentionally track small weights)
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.h5
+*.pb
+
+# Datasets & captured media
+data/
+datasets/
+*.mp4
+*.avi
+*.mov
+*.wav
+logs/
+runs/
+wandb/
